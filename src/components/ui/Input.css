@@ -1,0 +1,51 @@
+.pg-input-wrapper {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.pg-input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-color);
+    background-color: var(--surface-color);
+    color: var(--text-main);
+    font-family: inherit;
+    font-size: 1rem;
+    transition: all var(--transition-fast);
+    outline: none;
+}
+
+.pg-input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 2px var(--primary-light);
+}
+
+.pg-input--with-icon {
+    padding-left: 2.75rem;
+}
+
+.pg-input__icon {
+    position: absolute;
+    left: 0.875rem;
+    top: 0.875rem;
+    /* center considering no error msg space */
+    color: var(--text-muted);
+    pointer-events: none;
+}
+
+.pg-input--error {
+    border-color: var(--danger);
+}
+
+.pg-input--error:focus {
+    box-shadow: 0 0 0 2px #fecaca;
+}
+
+.pg-input__error-msg {
+    color: var(--danger);
+    font-size: 0.875rem;
+    margin-top: 0.25rem;
+}
